@@ -1,0 +1,69 @@
+---
+date: 2026-12-28T09:00:00+07:00
+title: "MongoDB Collection"
+group: ""
+sorts: 1
+terms: "programing"
+owner: Annisa Putri
+description: "Cara membuat dan mengelola collection di MongoDB"
+---
+
+## General
+Collection adalah tempat menyimpan document di MongoDB, mirip tabel pada database SQL. Collection bisa dibuat langsung, atau otomatis terbentuk saat data pertama dimasukkan.
+
+## Attribute
+- `createCollection()` : membuat collection
+- `show collections` : melihat daftar collection
+- `drop()` : menghapus collection
+
+## Example
+
+###  code snipet 1
+Membuat collection
+```js
+db.createCollection("buku")
+```
+
+###  code snipet 2
+Membuat collection lewat insert
+```js
+db.anggota.insertOne({ nama: "Sari" })
+```
+
+###  code snipet 3
+Melihat daftar collection
+```js
+show collections
+```
+
+###  code snipet 4
+Mengganti nama collection
+```js
+db.anggota.renameCollection("member")
+```
+
+###  code snipet 5
+Menghapus collection
+```js
+db.member.drop()
+```
+
+## Security and Privacy
+Perintah drop() menghapus seluruh data, jadi batasi hak akses dan siapkan cadangan.
+
+## Technical Summary
+Collection berada di dalam database dan menampung document berformat BSON.
+
+## Spesifications
+Contoh dijalankan lewat MongoDB Shell (mongosh).
+
+## Compability
+| Teknologi | Keterangan |
+|---|---|
+| mongosh | Sesuai contoh di atas |
+| Node.js | Lewat MongoDB Node.js Driver |
+| Python | Lewat PyMongo |
+
+## Reference
+- W3Schools. (n.d.). *MongoDB mongosh create collection*. https://www.w3schools.com/mongodb/mongodb_mongosh_create_collection.php
+
