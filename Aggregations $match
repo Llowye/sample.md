@@ -1,0 +1,10 @@
+// 1
+db.buku.aggregate([{ $match: { tahun: 2020 } }])
+// 2
+db.buku.aggregate([{ $match: { jumlah: { $gte: 3 } } }])
+// 3
+db.buku.aggregate([{ $match: { tahun: 2020, bahasa: "Indonesia" } }])
+// 4
+db.buku.aggregate([{ $match: { $or: [{ tahun: 2020 }, { jumlah: 0 }] } }])
+// 5
+db.buku.aggregate([{ $match: { judul: { $in: ["RDA", "DDC"] } } }])
