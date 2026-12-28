@@ -8,3 +8,6 @@ db.buku.deleteMany({ stok: 0 })
 db.buku.deleteMany({ tahun: { $lt: 2000 } })
 // 5
 db.buku.deleteMany({})
+
+LINK
+https://www.w3schools.com/mongodb/mongodb_mongosh_delete.php
