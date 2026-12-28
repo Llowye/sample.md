@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 28 december 2026
 title: "Collection"
 group: "MongoDB"
 sorts: 1
