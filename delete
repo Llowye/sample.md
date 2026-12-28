@@ -1,0 +1,10 @@
+// 1
+db.buku.deleteOne({ judul: "RDA" })
+// 2
+db.buku.deleteOne({ _id: 10 })
+// 3
+db.buku.deleteMany({ stok: 0 })
+// 4
+db.buku.deleteMany({ tahun: { $lt: 2000 } })
+// 5
+db.buku.deleteMany({})
