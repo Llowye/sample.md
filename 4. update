@@ -8,3 +8,5 @@ db.buku.updateOne({ judul: "RDA" }, { $inc: { stok: 1 } })
 db.buku.updateOne({ judul: "DDC" }, { $set: { stok: 1 } }, { upsert: true })
 // 5
 db.buku.updateMany({}, { $set: { bahasa: "Indonesia" } })
+
+https://www.w3schools.com/mongodb/mongodb_mongosh_update.php
