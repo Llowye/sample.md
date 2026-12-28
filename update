@@ -1,0 +1,10 @@
+// 1
+db.buku.updateOne({ judul: "RDA" }, { $set: { stok: 4 } })
+// 2
+db.buku.updateMany({ stok: 0 }, { $set: { status: "habis" } })
+// 3
+db.buku.updateOne({ judul: "RDA" }, { $inc: { stok: 1 } })
+// 4
+db.buku.updateOne({ judul: "DDC" }, { $set: { stok: 1 } }, { upsert: true })
+// 5
+db.buku.updateMany({}, { $set: { bahasa: "Indonesia" } })
