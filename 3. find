@@ -8,3 +8,5 @@ db.buku.find({ judul: "RDA" })
 db.buku.find({}, { judul: 1 })
 // 5
 db.buku.find({}, { _id: 0 })
+
+https://www.w3schools.com/mongodb/mongodb_mongosh_find.php
