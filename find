@@ -1,0 +1,10 @@
+// 1
+db.buku.find()
+// 2
+db.buku.findOne()
+// 3
+db.buku.find({ judul: "RDA" })
+// 4
+db.buku.find({}, { judul: 1 })
+// 5
+db.buku.find({}, { _id: 0 })
