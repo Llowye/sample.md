@@ -39,7 +39,6 @@ db.posts.find({ $or: [{ category: "News" }, { likes: { $lt: 3 } }] })
 ```
 
 ###  code snipet 5
-Contoh tambahan
 ```js
 db.posts.find({ title: { $regex: "Post" } })
 ```
